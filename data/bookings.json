@@ -2,6 +2,20 @@
   "bookings": [
     {
       "status": "A traiter",
+      "name": "Adrian",
+      "email": "adrian@touristcenters.com",
+      "course": "Solo — 2h",
+      "quantity": "1",
+      "date": "",
+      "total": "140 €",
+      "promo": "",
+      "message": "Hi,\n\nWe're putting together Tourist, a catalogue for travelers. Just add your place at touristcenters.com. Free for you, no commission.\n\nAny questions - just email adrian@touristcenters.com.\n\nAdrian",
+      "lang": "en",
+      "received": "2026-12-06 20:13",
+      "note": ""
+    },
+    {
+      "status": "A traiter",
       "name": "Francis",
       "email": "francis.niyonkuru@gmail.com",
       "course": "Solo — 2h",
