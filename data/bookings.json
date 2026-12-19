@@ -2,6 +2,20 @@
   "bookings": [
     {
       "status": "A traiter",
+      "name": "Beatrice",
+      "email": "beatrice@touristroam.com",
+      "course": "Solo — 2h",
+      "quantity": "1",
+      "date": "",
+      "total": "140 €",
+      "promo": "",
+      "message": "Hi there,\n\nI wrote to you earlier through your website form. We would like to include putochinez.com in Tourist, a catalog of places for travelers. It is free. We take no commission. Guests book with you directly.\n\nIf you agree, send \"yes\" to beatrice@touristroam.com. I will do everything else.\nOr register yourself at touristroam.com\n\nNo interest? Just say so and I will stop writing.\n\nBeatrice\nTourist",
+      "lang": "en",
+      "received": "2026-12-19 15:29",
+      "note": ""
+    },
+    {
+      "status": "A traiter",
       "name": "Adrian",
       "email": "adrian@touristcenters.com",
       "course": "Solo — 2h",
