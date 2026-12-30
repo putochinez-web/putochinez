@@ -2,6 +2,20 @@
   "bookings": [
     {
       "status": "A traiter",
+      "name": "Mia",
+      "email": "mia@touristinvited.com",
+      "course": "Solo — 2h",
+      "quantity": "1",
+      "date": "",
+      "total": "140 €",
+      "promo": "",
+      "message": "Good day,\n\nSome time ago I sent you a message through your website. We want to show putochinez.com in Tourist. It is a catalog for travelers. There is no fee and no commission. Guests contact you and book with you.\n\nSend one word, \"yes\", to mia@touristinvited.com, and I will add you. You can also sign up yourself: touristinvited.com\n\nNo interest? Just say so and I will stop writing.\n\nHave a good day,\nMia\nTourist",
+      "lang": "en",
+      "received": "2026-12-30 18:31",
+      "note": ""
+    },
+    {
+      "status": "A traiter",
       "name": "Beatrice",
       "email": "beatrice@touristroam.com",
       "course": "Solo — 2h",
